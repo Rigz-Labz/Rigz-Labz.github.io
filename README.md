@@ -19,7 +19,7 @@ The home of **Rigz Labz**, my personal projects. The root is a small Rigz Labz l
 |---|---|
 | `index.html` | Rigz Labz landing page |
 | `liftz/index.html` | Rigz Liftz: how it works, the GitHub Actions gym-to-story flow, the cards, the dashboard, then "More from Rigz Labz" |
-| `arrowz/index.html` | Rigz Arrowz: how it works, reading the plotted arrows, the cards, the dashboard |
+| `arrowz/index.html` | Rigz Arrowz: how it works, reading the plotted arrows, the cards, sending scores to the club records (Golden Records), the dashboard |
 | `arrowz.html` | Redirect to `/arrowz/` (the page lived there briefly) |
 | `privacy.html` | Privacy policy, both tools |
 | `style.css` | Styles for every page (black, `#00FF00` green, `#B47CFF` violet). Tool pages link it as `../style.css` |

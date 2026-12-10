@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rigz Arrowz · My archery, by the numbers</title>
-<meta name="description" content="Rigz Arrowz, a Rigz Labz project: my archery practice from Archery Success, turned into handicaps, groupings, a dashboard and Instagram cards.">
+<meta name="description" content="Rigz Arrowz, a Rigz Labz project: my archery practice from Archery Success, turned into handicaps, groupings, a dashboard, Instagram cards and scores for my club's records.">
 <meta property="og:title" content="My archery, by the numbers">
 <meta property="og:description" content="Every arrow I score, turned into handicaps, groupings and cards.">
 <meta property="og:image" content="https://rigz-labz.github.io/img/og-arrowz.png">
@@ -24,6 +24,7 @@
       <a class="hide-sm" href="#how">How it works</a>
       <a class="hide-sm" href="#plot">Grouping</a>
       <a class="hide-sm" href="#cards">Cards</a>
+      <a class="hide-sm" href="#records">Club records</a>
       <a href="../liftz/">Liftz</a>
       <a href="../arrowz/" aria-current="page">Arrowz</a>
       <a href="https://www.instagram.com/p_rigz/">@p_rigz</a>
@@ -105,6 +106,25 @@
   </div>
 </section>
 
+<section id="records" class="feature">
+  <div class="wrap">
+    <p class="kicker">Club records</p>
+    <h2>One upload, cards and club records</h2>
+    <p class="lead">My club keeps its records in Golden Records, which works out handicaps and classifications. Rigz Arrowz now sends my scores there for me, so I don't type them in by hand.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Shoot</h3><p>I score the round in Archery Success, as usual.</p></div>
+      <div class="step"><div class="n">2</div><h3>Upload</h3><p>From my phone, I upload the round's scorecard to my own upload page.</p></div>
+      <div class="step"><div class="n">3</div><h3>One button</h3><p>I press Run in the GitHub app. Rigz Arrowz reads the scorecard and makes the cards.</p></div>
+      <div class="step"><div class="n">4</div><h3>Recorded</h3><p>The same run sends the score to Golden Records, and lists what it sent.</p></div>
+    </div>
+    <div class="points">
+      <div><h3>Never twice</h3><p>Before sending, it checks which scores Golden Records already has, and skips them. Unfinished rounds stay out.</p></div>
+      <div><h3>Only the score</h3><p>The round, bow, date, score, hits, golds and Xs. No name, email or date of birth goes with it.</p></div>
+      <div><h3>New rounds only</h3><p>It starts from 10 December 2026, so my older scores stay exactly as the club has them.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="dashboard">
   <div class="wrap">
     <p class="kicker">The dashboard</p>
@@ -123,7 +143,7 @@
     <h2>Built with Claude Code</h2>
     <p class="lead"><span class="g">Rigz Arrowz</span> is the second <span class="g">Rigz Labz</span> project, built on what I made for <a href="../liftz/">Rigz Liftz</a>.</p>
     <div class="chips">
-      <span class="hl">Claude Code</span><span>Archery Success exports</span><span>archeryutils</span><span>Python</span><span>pandas</span>
+      <span class="hl">Claude Code</span><span>Archery Success exports</span><span>Golden Records API</span><span>GitHub Actions</span><span>archeryutils</span><span>Python</span><span>pandas</span>
       <span>Pillow</span><span>SQLite</span><span>Streamlit</span><span>Plotly</span>
     </div>
   </div>
@@ -134,7 +154,7 @@
     <img class="liftz" src="../img/logo-arrowz.png" alt="Rigz Arrowz" width="78" height="45">
     <div>
       <p style="margin:0"><span class="g">Rigz Arrowz</span> is a <span class="g">Rigz Labz</span> project: a personal tool for my own shooting. It isn't a public service.</p>
-      <p class="small">Uses data exported from Archery Success. Not affiliated with or endorsed by Archery Success. Handicaps via archeryutils.</p>
+      <p class="small">Uses data exported from Archery Success. Not affiliated with or endorsed by Archery Success. Sends my scores to Golden Records Online; not affiliated with or endorsed by Golden Records or Toxik Software. Handicaps via archeryutils.</p>
     </div>
     <nav><a href="../liftz/">Rigz Liftz</a><a href="../privacy.html">Privacy policy</a><a href="https://www.instagram.com/p_rigz/">Instagram</a></nav>
   </div>
